@@ -9,7 +9,7 @@ https://mcphub.tools
 | --- | --- | --- | --- | --- |
 | [llm-context-py](https://github.com/cyberchitta/llm-context.py) | cyberchitta | Share code with LLMs via Model Context Protocol or clipboard. Rule-based customization enables easy switching between different tasks (like code review and documentation). Includes smart code outlining. | 204 | LLM, automation |
 | [eechat](https://github.com/Lucassssss/eechat) | Lucassssss | 🚀 Powerful Local AI Chat Application - Mcp, Secure, Efficient, Personalized 本地化部署的大模型客户端 | 83 | AI, Chat |
-| [AIaW](https://github.com/NitroRCr/AIaW) | NitroRCr | AI as Workspace - A better AI (LLM) client. Full-featured, lightweight. Support multiple workspaces, plugin system, cross-platform, local first + real-time cloud sync, Artifacts, MCP | 更好的 AI 客户端 | 987 | AI, LLM |
+| [AIaW](https://github.com/NitroRCr/AIaW) | NitroRCr | AI as Workspace - A better AI (LLM) client. Full-featured, lightweight. Support multiple workspaces, plugin system, cross-platform, local first + real-time cloud sync, Artifacts, MCP 更好的 AI 客户端 | 987 | AI, LLM |
 | [chainlit](https://github.com/chainlit/chainlit) | Chainlit | Build Conversational AI in minutes ⚡️ | 9489 | AI, Chatbot |
 | [chatmcp](https://github.com/daodao97/chatmcp) | daodao97 | ChatMCP is an AI chat client implementing the Model Context Protocol (MCP). | 1449 | AI, chat |
 | [cherry-studio](https://github.com/CherryHQ/cherry-studio) | CherryHQ | 🍒 Cherry Studio is a desktop client that supports for multiple LLM providers. | 25334 | LLM, desktop |
