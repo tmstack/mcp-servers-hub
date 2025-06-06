@@ -4,6 +4,10 @@ This platform is your centralized gateway to exploring, implementing, and innova
 
 https://mcphub.tools
 
+Your Platform to Discover Indie Hacker Tools & Products.
+
+https://indiehackerhub.com
+
 ## MCP Clients  
 | Name | Author | Description | Stars | Tags |
 | --- | --- | --- | --- | --- |
