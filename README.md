@@ -1021,6 +1021,7 @@ This platform is your centralized gateway to exploring, implementing, and innova
 | [mcp-optionsflow](https://github.com/twolven/mcp-optionsflow) | twolven | An MCP server providing advanced options analysis through Yahoo Finance, supporting Greeks calculations, strategy evaluation (CCS/PCS/CSP/CC), and risk metrics. Built for MCP with Claude.ai. | 7 | Finance, Analysis |
 | [tasty-agent](https://github.com/ferdousbhai/tasty-agent) | ferdousbhai | Let Claude manage your tastytrade portfolio. | 11 | tastytrade, portfolio |
 | [investor-agent](https://github.com/ferdousbhai/investor-agent) | ferdousbhai | A Model Context Protocol server for building an investor agent | 66 | Protocol, Investor |
+| [NotFair](https://github.com/nowork-studio/NotFair) | nowork-studio | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads — connects to live campaign and analytics data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP. | 2924 | SEO, Ads, Marketing |
 
 ## Game Development  
 | Name | Author | Description | Stars | Tags |
