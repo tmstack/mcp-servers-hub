@@ -1066,9 +1066,10 @@ This platform is your centralized gateway to exploring, implementing, and innova
 ## Social Media Integration  
 | Name | Author | Description | Stars | Tags |
 | --- | --- | --- | --- | --- |
-| [twitter-mcp](https://github.com/EnesCinr/twitter-mcp) | EnesCinr | A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter. | 183 | Twitter, API |
-| [mcp-twikit](https://github.com/adhikasp/mcp-twikit) | adhikasp | A Model Context Protocol (MCP) server for interacting with Twitter. | 144 | Twitter, API |
-| [mcp-server-reddit](https://github.com/Hawstein/mcp-server-reddit) | Hawstein | A Model Context Protocol (MCP) server that provides tools for fetching Reddit content, including frontpage posts, subreddit information and hot posts, post details, and comments. | 30 | Reddit, API |
+| [twitter-mcp](https://github.com/EnesCinr/twitter-mcp) | EnesCinr | A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter. | 401 | Twitter, API |
+| [mcp-twikit](https://github.com/adhikasp/mcp-twikit) | adhikasp | A Model Context Protocol (MCP) server for interacting with Twitter. | 236 | Twitter, API |
+| [mcp-server-reddit](https://github.com/Hawstein/mcp-server-reddit) | Hawstein | A Model Context Protocol (MCP) server that provides tools for fetching Reddit content, including frontpage posts, subreddit information and hot posts, post details, and comments. | 181 | Reddit, API |
+| [x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) | Xquik-dev | Remote X data through MCP, with search, extraction, monitoring, webhooks, and SDKs. | 151 | X, MCP, API |
 | [linkedin-mcp-server](https://github.com/fredericbarthelet/linkedin-mcp-server) | fredericbarthelet | An MCP Server for Linkedin API | 25 | LinkedIn, API |
 | [beyond-mcp-server](https://github.com/Beyond-Network-AI/beyond-mcp-server) | Beyond-Network-AI | An Extensible Model Context Protocol (MCP) server | 11 | Extensible, Protocol |
 | [mcp-twitter-server](https://github.com/crazyrabbitLTC/mcp-twitter-server) | crazyrabbitLTC | Model Context Protocol Server for Accessing twitter | 12 | Twitter, Protocol |
