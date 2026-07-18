@@ -1067,15 +1067,17 @@ This platform is your centralized gateway to exploring, implementing, and innova
 | Name | Author | Description | Stars | Tags |
 | --- | --- | --- | --- | --- |
 | [twitter-mcp](https://github.com/EnesCinr/twitter-mcp) | EnesCinr | A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter. | 401 | Twitter, API |
-| [mcp-twikit](https://github.com/adhikasp/mcp-twikit) | adhikasp | A Model Context Protocol (MCP) server for interacting with Twitter. | 236 | Twitter, API |
+| [mcp-twikit](https://github.com/adhikasp/mcp-twikit) | adhikasp | A Model Context Protocol (MCP) server for interacting with Twitter. | 235 | Twitter, API |
 | [mcp-server-reddit](https://github.com/Hawstein/mcp-server-reddit) | Hawstein | A Model Context Protocol (MCP) server that provides tools for fetching Reddit content, including frontpage posts, subreddit information and hot posts, post details, and comments. | 181 | Reddit, API |
-| [x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) | Xquik-dev | Remote X data through MCP, with search, extraction, monitoring, webhooks, and SDKs. | 151 | X, MCP, API |
-| [linkedin-mcp-server](https://github.com/fredericbarthelet/linkedin-mcp-server) | fredericbarthelet | An MCP Server for Linkedin API | 25 | LinkedIn, API |
-| [beyond-mcp-server](https://github.com/Beyond-Network-AI/beyond-mcp-server) | Beyond-Network-AI | An Extensible Model Context Protocol (MCP) server | 11 | Extensible, Protocol |
-| [mcp-twitter-server](https://github.com/crazyrabbitLTC/mcp-twitter-server) | crazyrabbitLTC | Model Context Protocol Server for Accessing twitter | 12 | Twitter, Protocol |
-| [hdw-mcp-server](https://github.com/horizondatawave/hdw-mcp-server) | horizondatawave | A Model Context Protocol (MCP) server that provides comprehensive access to LinkedIn data and functionalities using the HorizonDataWave API, enabling not only data retrieval but also robust management of user accounts. | 13 | LinkedIn, API |
-| [instagram-server-next-mcp](https://github.com/duhlink/instagram-server-next-mcp) | duhlink | instagram server next mcp | 14 | Instagram, Next |
-| [tiktok-mcp](https://github.com/Seym0n/tiktok-mcp) | Seym0n | Model Context Protocol (MCP) with TikTok integration | 28 | TikTok, Protocol |
+| [x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) | Xquik-dev | Remote X data through MCP, with search, extraction, monitoring, webhooks, and SDKs. | 155 | X, MCP, API |
+| [linkedin-mcp-server](https://github.com/fredericbarthelet/linkedin-mcp-server) | fredericbarthelet | An MCP Server for LinkedIn API | 38 | LinkedIn, API |
+| [beyond-mcp-server](https://github.com/Beyond-Network-AI/beyond-mcp-server) | Beyond-Network-AI | An Extensible Model Context Protocol (MCP) server | 13 | Extensible, Protocol |
+| [mcp-twitter-server](https://github.com/crazyrabbitLTC/mcp-twitter-server) | crazyrabbitLTC | Model Context Protocol Server for Accessing twitter | 25 | Twitter, Protocol |
+| [anysite-mcp-server](https://github.com/anysiteio/anysite-mcp-server) | anysiteio | A Model Context Protocol (MCP) server for LinkedIn data retrieval and account management. | 62 | LinkedIn, API |
+| [instagram-server-next-mcp](https://github.com/duhlink/instagram-server-next-mcp) | duhlink | instagram server next mcp | 50 | Instagram, Next |
+| [tiktok-mcp](https://github.com/Seym0n/tiktok-mcp) | Seym0n | Model Context Protocol (MCP) with TikTok integration | 183 | TikTok, Protocol |
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 ## Education and Research  
 | Name | Author | Description | Stars | Tags |
