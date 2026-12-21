@@ -744,6 +744,7 @@ This platform is your centralized gateway to exploring, implementing, and innova
 | [ancestry-mcp](https://github.com/reeeeemo/ancestry-mcp) | reeeeemo | Ancestry MCP server made with Python that allows interactability with .ged (GEDCOM) files | 20 | Python, GEDCOM |
 | [memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) | modelcontextprotocol | A basic implementation of persistent memory using a local knowledge graph. This lets Claude remember information about the user across chats. | 0 | knowledge-graph, persistent-memory |
 | [sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry) | modelcontextprotocol | A Model Context Protocol server for retrieving and analyzing issues from Sentry.io. This server provides tools to inspect error reports, stacktraces, and other debugging information from your Sentry account. | 0 | Sentry, debugging |
+| [ReMynd](https://github.com/move37-com/remynd-mcp) | - | Local photographic memory for your Mac and your AI agents. | - | Productivity |
 
 ## Search and Information Retrieval  
 | Name | Author | Description | Stars | Tags |
