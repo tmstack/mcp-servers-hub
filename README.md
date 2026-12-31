@@ -808,6 +808,7 @@ This platform is your centralized gateway to exploring, implementing, and innova
 | [mcp-ragdocs](https://github.com/hannesrudolph/mcp-ragdocs) | hannesrudolph | An MCP server implementation that provides tools for retrieving and processing documentation through vector search, enabling AI assistants to augment their responses with relevant documentation context. | 143 | vector, documentation |
 | [brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) | modelcontextprotocol | An MCP server implementation that integrates the Brave Search API, providing both web and local search capabilities. | 0 | Search, API |
 | [aws-kb-retrieval-server](https://github.com/modelcontextprotocol/servers/tree/main/src/aws-kb-retrieval-server) | modelcontextprotocol | An MCP server implementation for retrieving information from the AWS Knowledge Base using the Bedrock Agent Runtime. | 0 | AWS, Bedrock |
+| [Jobs API](https://github.com/thejobsapi/mcp-server) | thejobsapi | Search job postings by title and city, then look up a posting by ID. Includes a free US sample. | 0 | Jobs, Search |
 
 ## Communication  
 | Name | Author | Description | Stars | Tags |
