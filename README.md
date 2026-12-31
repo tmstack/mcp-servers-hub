@@ -26,7 +26,7 @@ This platform is your centralized gateway to exploring, implementing, and innova
 | [mcp-client-cli](https://github.com/adhikasp/mcp-client-cli) | adhikasp | A simple CLI to run LLM prompt and implement MCP client. | 433 | CLI, LLM |
 | [mcp-client-slackbot](https://github.com/sooperset/mcp-client-slackbot) | sooperset | Simple Slackbot MCP Client | 72 | Slackbot, Client |
 | [nerve](https://github.com/evilsocket/nerve) | evilsocket | The Simple Agent Development Kit. | 1029 | Agent, Development |
-| [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPTNextWeb | ✨ Light and Fast AI Assistant. Support: Web | iOS | MacOS | Android |  Linux | Windows | 83141 | AI, Assistant |
+| [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPTNextWeb | ✨ Light and Fast AI Assistant. Support: Web \| iOS \| MacOS \| Android \|  Linux \| Windows | 83141 | AI, Assistant |
 | [oterm](https://github.com/ggozad/oterm) | ggozad | the terminal client for Ollama | 1726 | Terminal, Ollama |
 | [superinterface](https://github.com/supercorp-ai/superinterface) | supercorp-ai | Superinterface is an AI assistants library for building AI capabilities into your app or website. You use React components and hooks to build AI-first assistants-based interfaces like chats and wizards. | 198 | React, AI |
 | [seekchat](https://github.com/seekrays/seekchat) | seekrays | ✨ A Sleek and Powerful AI Desktop Assistant that supports MCP integration✨ | 23 | AI, Desktop |
@@ -228,7 +228,7 @@ This platform is your centralized gateway to exploring, implementing, and innova
 | [MCP-Backup-Server](https://github.com/hexitex/MCP-Backup-Server) | hexitex | A Model Context Protocol (MCP) server implementation that provides file backup and restoration capabilities | 2 | backup, restore |
 | [omniparser-autogui-mcp](https://github.com/NON906/omniparser-autogui-mcp) | NON906 | Automatic operation of on-screen GUI. | 28 | GUI, automation |
 | [langchain-mcp](https://github.com/rectalogic/langchain-mcp) | rectalogic | Model Context Protocol tool support for LangChain | 173 | LangChain, Protocol |
-| [screenpipe](https://github.com/mediar-ai/screenpipe) | mediar-ai | AI app store powered by 24/7 desktop history.  open source | 100% local | dev friendly | 24/7 screen, mic recording | 13400 | AI, local |
+| [screenpipe](https://github.com/mediar-ai/screenpipe) | mediar-ai | AI app store powered by 24/7 desktop history.  open source \| 100% local \| dev friendly \| 24/7 screen, mic recording | 13400 | AI, local |
 | [everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything) | modelcontextprotocol | This MCP server attempts to exercise all the features of the MCP protocol. It is not intended to be a useful server, but rather a test server for builders of MCP clients. It implements prompts, tools, resources, sampling, and more to showcase MCP capabilities. | 0 | testing, protocol |
 | [puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) | modelcontextprotocol | A Model Context Protocol server that provides browser automation capabilities using Puppeteer. This server enables LLMs to interact with web pages, take screenshots, and execute JavaScript in a real browser environment. | 0 | Puppeteer, Automation |
 | [git](https://github.com/modelcontextprotocol/servers/tree/main/src/git) | modelcontextprotocol | A Model Context Protocol server for Git repository interaction and automation. This server provides tools to read, search, and manipulate Git repositories via Large Language Models. | 0 | Git, LLM |
@@ -344,7 +344,7 @@ This platform is your centralized gateway to exploring, implementing, and innova
 | [server-hyperliquid](https://github.com/mektigboy/server-hyperliquid) | mektigboy | MCP Hyperliquid (https://app.hyperliquid.xyz) server | 10 | Hyperliquid, DeFi |
 | [mcp-openapi-schema](https://github.com/hannesj/mcp-openapi-schema) | hannesj | OpenAPI Schema Model Context Protocol Server | 20 | OpenAPI, Schema |
 | [mcp-go-example](https://github.com/masacento/mcp-go-example) | masacento | Model Context Protocol server example using Go | 9 | Go, Protocol |
-| [mcpeserver](https://github.com/IamToqst/mcpeserver) | IamToqst | Minecraft: PE Server | API 2.0.0 | PocketMine MP installer for Termux. | 7 | PocketMine, Termux |
+| [mcpeserver](https://github.com/IamToqst/mcpeserver) | IamToqst | Minecraft: PE Server \| API 2.0.0 \| PocketMine MP installer for Termux. | 7 | PocketMine, Termux |
 | [mcp-registry](https://github.com/ARadRareness/mcp-registry) | ARadRareness | A central registry and HTTP interface for coordinating Model Context Protocol (MCP) servers. | 15 | registry, HTTP |
 | [postgresql-mcp-server](https://github.com/nahmanmate/postgresql-mcp-server) | nahmanmate | postgresql mcp server | 10 | PostgreSQL, Database |
 | [mssql_mcp_server](https://github.com/JexinSam/mssql_mcp_server) | JexinSam | A Model Context Protocol (MCP) server facilitating secure interactions with MSSQL databases. | 13 | MSSQL, secure |
@@ -749,7 +749,7 @@ This platform is your centralized gateway to exploring, implementing, and innova
 | Name | Author | Description | Stars | Tags |
 | --- | --- | --- | --- | --- |
 | [modelcontextprotocol](https://github.com/ppl-ai/modelcontextprotocol) | ppl-ai | A Model Context Protocol Server connector for Perplexity API, to enable web search without leaving the MCP ecosystem. | 936 | Perplexity, connector |
-| [exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | exa-labs | Claude can perform Web Search | Exa with MCP (Model Context Protocol) | 539 | WebSearch, Exa |
+| [exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | exa-labs | Claude can perform Web Search \| Exa with MCP (Model Context Protocol) | 539 | WebSearch, Exa |
 | [mcp-webresearch](https://github.com/mzxrai/mcp-webresearch) | mzxrai | MCP web research server (give Claude real-time info from the web) | 228 | web, research |
 | [google-search](https://github.com/web-agent-master/google-search) | web-agent-master | A Playwright-based Node.js tool that bypasses search engine anti-scraping mechanisms to execute Google searches. Local alternative to SERP APIs with MCP server integration. | 210 | Playwright, Node.js |
 | [perplexity-mcp](https://github.com/jsonallen/perplexity-mcp) | jsonallen | A Model Context Protocol (MCP) server that provides web search functionality using Perplexity AI's API. | 123 | API, search |
